@@ -1,5 +1,6 @@
 # Импортируем необходимые типы и классы из FastAPI и других библиотек
 from config_log import ConfigLogger
+
 logF = ConfigLogger.get_logger("OnlyFile")
 
 import urllib.parse
@@ -25,7 +26,7 @@ def get_google_oauth_redirect_uri():
     # Генерируем ссылку для авторизации через Google
     uri: str = generate_google_oauth_redirect_uri()
     logF.info(f"{uri}")
-    
+
     # Перенаправляем пользователя на эту ссылку
     return RedirectResponse(url=uri, status_code=302)
 
@@ -83,7 +84,7 @@ async def handle_code(
     redirect_params = {
         "userName": user_data.get("name"),
         "picUrl": user_data.get("picture"),
-        "fileNames": json.dumps(files) # Сериализуем список файлов в JSON-строку
+        "fileNames": json.dumps(files),  # Сериализуем список файлов в JSON-строку
     }
 
     # URL-кодируем параметры

@@ -1,7 +1,5 @@
 ### Описание проекта
 Готовое веб-приложение (фронтенд + бэкенд) для получения информации о пользователе через Open ID Connect, и получения прав на ресурсы в Google Календаре и Google Диске.
-<img src="docs/vhod_s_google.png" alt="Вход с google" width="400"/>
-
 ### Видео
 Видео с написанием проекта -> https://www.youtube.com/watch?v=0finVGfKvHU
 
